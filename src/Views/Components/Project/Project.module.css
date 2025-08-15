@@ -20,6 +20,8 @@
     background-color: rgb(43, 98, 98);
     color: white;
     transition: 1s;
+    border: 1px solid;
+    box-shadow: 5px 10px #888888;
 }
 .project:hover strong{
     background-color: rgb(43, 98, 98);
