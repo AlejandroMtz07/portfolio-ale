@@ -9,9 +9,9 @@ type ProjectProps = {
 export const ProjectContainer = ({title,description,url}:ProjectProps) =>{
   return (
     <div className={style.project}>
-        <strong>Name:</strong>{title}<br/>
+        <strong>Name: </strong>{title}<br/>
         <strong>Duration: </strong>{description}<br/>
-        <a href={url}>Go ahead</a>
+        <br/><a href={url}>See project</a>
     </div>
   )
 }

@@ -26,7 +26,9 @@
     transition: 1s;
 }
 .project:hover a{
-    background-color: rgb(43, 98, 98);
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
     color: white;
     transition: 1s;
 }
