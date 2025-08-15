@@ -1,0 +1,32 @@
+.project{
+    padding: 20px;
+    border-radius: 10px;
+    background-color: darkgray;
+    line-height: 30px;
+    text-align: center;
+    transition: 1s;
+}
+.project strong{
+    background-color: darkgray;
+    transition: 1s;
+}
+.project a{
+    text-decoration: none;
+    background-color: darkgray;
+    transition: 1s;
+    color: black;
+}
+.project:hover{
+    background-color: rgb(43, 98, 98);
+    color: white;
+    transition: 1s;
+}
+.project:hover strong{
+    background-color: rgb(43, 98, 98);
+    transition: 1s;
+}
+.project:hover a{
+    background-color: rgb(43, 98, 98);
+    color: white;
+    transition: 1s;
+}

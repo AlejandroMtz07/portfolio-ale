@@ -1,4 +1,4 @@
-import '../../stylesheets/app.css'
+import style from './Project.module.css'
 
 type ProjectProps = {
     title:string;
@@ -8,7 +8,7 @@ type ProjectProps = {
 
 export const ProjectContainer = ({title,description,url}:ProjectProps) =>{
   return (
-    <div className='project'>
+    <div className={style.project}>
         <strong>Name:</strong>{title}<br/>
         <strong>Duration: </strong>{description}<br/>
         <a href={url}>Go ahead</a>

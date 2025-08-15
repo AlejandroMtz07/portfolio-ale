@@ -1,0 +1,17 @@
+.imageContainer{
+    text-align: center;
+    padding: 20px;
+}
+.presentationImage{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.presentationImage:hover{
+    height: 400px;
+    width: 400px;
+    transform: scale(1);
+}
