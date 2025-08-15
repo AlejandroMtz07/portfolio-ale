@@ -4,6 +4,12 @@
     font-size: large;
     background-color: whitesmoke;
 }
+.app-container{
+    padding: 10px;
+    border: 2px solid black;
+    margin: 20px 20px 20px 20px;
+    border-radius: 10px;
+}
 .image-container{
     text-align: center;
     padding: 20px;

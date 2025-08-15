@@ -10,7 +10,7 @@ type AppProps = {
 
 export const App = ({projects}:AppProps) =>{
   return (
-    <>
+    <div className="app-container">
       <PresentationImage
         image='/presentation-image.jpg'
         name='Juan Alejandro Santos Martínez.'
@@ -26,7 +26,7 @@ export const App = ({projects}:AppProps) =>{
       <div className="container">
         <ProjectsContainer projectList={projects}/>
       </div>
-    </>
+    </div>
   )
 }
 
